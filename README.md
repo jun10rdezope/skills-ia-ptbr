@@ -1,6 +1,6 @@
 # Skills de IA em português do Brasil
 
-Catálogo de skills para agentes de IA, criadas por Junior Oliveira para tarefas do dia a dia no Brasil: revisar textos, montar anúncios de marketplace e documentar atendimentos de suporte Windows.
+Catálogo de skills para agentes de IA, criadas por Junior Oliveira para tarefas do dia a dia no Brasil: revisar textos, montar anúncios de marketplace, documentar atendimentos de suporte Windows, organizar finanças de MEI e recebimentos de profissionais de saúde, e revisar páginas para busca e IA.
 
 Este repositório é só uma vitrine. Cada skill é paga e vendida separadamente na SkillHQ. O download do pacote é feito pela página da SkillHQ depois da compra.
 
@@ -9,6 +9,9 @@ Este repositório é só uma vitrine. Cada skill é paga e vendida separadamente
 | [humanizador-ptbr](https://skillhq.dev/skills/junior-oliveira/humanizador-ptbr) | Tirar vícios de IA de textos em português | $7 |
 | [anuncios-ml-shopee](https://skillhq.dev/skills/junior-oliveira/anuncios-ml-shopee) | Criar e revisar anúncios para Mercado Livre, Shopee e TikTok Shop | $9 |
 | [suporte-windows-chamados](https://skillhq.dev/skills/junior-oliveira/suporte-windows-chamados) | Orientar diagnósticos no Windows 10/11 e gerar relatórios de chamados | $7 |
+| [pix-mei-financas](https://skillhq.dev/skills/junior-oliveira/pix-mei-financas) | Organizar entradas e saídas de MEI, inclusive Pix, e resumir o mês e o ano | $7 |
+| [receita-saude-carne-leao](https://skillhq.dev/skills/junior-oliveira/receita-saude-carne-leao) | Organizar pagamentos de pacientes, recibos do Receita Saúde e o resumo do Carnê-Leão | $9 |
+| [seo-geo-br](https://skillhq.dev/skills/junior-oliveira/seo-geo-br) | Revisar páginas de negócios brasileiros para busca (SEO) e respostas de IA (GEO) | $8 |
 
 Preços em dólares americanos. A compra é feita na SkillHQ; confira o valor atual na página de cada skill.
 
@@ -48,6 +51,42 @@ Orienta o diagnóstico de problemas no Windows 10 e 11 e transforma listas de ch
 
 **Indicado para:** técnicos de campo, prestadores de TI e help desk.
 
+## pix-mei-financas — $7
+
+[Ver no SkillHQ →](https://skillhq.dev/skills/junior-oliveira/pix-mei-financas)
+
+Organiza entradas e saídas de MEI, inclusive Pix, a partir de planilha ou extrato transcrito. Separa venda de serviço, venda de comércio, devolução, transferência entre contas próprias, retirada pessoal, despesa e lançamento não identificado. Não conecta banco, não paga e não gera Pix real.
+
+- Entrega resumo por mês e do ano, despesas por categoria, diferença entre entradas e saídas, pendências e lembrete de DAS e DASN-SIMEI.
+- Pix sem identificação de venda não entra como renda, e possíveis duplicatas são apontadas sem apagar nada.
+- Compara as vendas com o teto anual do MEI somente quando o limite é informado, e avisa quando ele é ultrapassado.
+
+**Indicado para:** MEIs que recebem por Pix, misturam conta pessoal e da empresa e precisam organizar o mês.
+
+## receita-saude-carne-leao — $9
+
+[Ver no SkillHQ →](https://skillhq.dev/skills/junior-oliveira/receita-saude-carne-leao)
+
+Organiza pagamentos recebidos de pacientes por profissional de saúde pessoa física, aponta recibo do Receita Saúde ainda não emitido e prepara um resumo mensal para o Carnê-Leão. Não emite recibo, não acessa gov.br, não envia declaração e não calcula imposto.
+
+- Entrega lista mensal de recebimentos, recibos a emitir ou conferir, resumo para o Carnê-Leão e dúvidas para levar ao contador.
+- Separa pagador pessoa física e pessoa jurídica, e marca campos faltantes, CPF inválido e possíveis duplicatas.
+- Mascara o CPF nos relatórios e não pede diagnóstico, conteúdo de sessão nem senha.
+
+**Indicado para:** psicólogos, médicos, dentistas e outros profissionais de saúde que atendem como pessoa física.
+
+## seo-geo-br — $8
+
+[Ver no SkillHQ →](https://skillhq.dev/skills/junior-oliveira/seo-geo-br)
+
+Revisa página de clínica, loja ou serviço brasileiro para busca (SEO) e para resposta de assistente de IA (GEO), a partir do HTML ou de uma descrição da página. Não publica o site, não promete primeira posição e não inventa volume de busca, avaliação ou preço.
+
+- Entrega problemas por prioridade, evidência encontrada no HTML, title e meta description sugeridos, ajustes de conteúdo e próximos passos.
+- Confere title, meta description, H1 a H3, texto alternativo de imagens, links internos, canonical, meta robots, idioma da página e JSON-LD.
+- Orienta respostas diretas às perguntas dos clientes, autoria, datas e fontes, para o conteúdo poder ser citado sem perder o contexto.
+
+**Indicado para:** donos de negócio, social media e profissionais que revisam a página antes de mexer no site.
+
 ## Compatibilidade e uso
 
 As skills seguem o padrão [Agent Skills](https://agentskills.io/specification) e podem ser usadas no Cursor e no Claude. Cada pacote inclui exemplos e um script em Python 3.9 ou superior, que usa apenas a biblioteca padrão e grava texto em UTF-8 no Windows. Os agentes também conseguem seguir as instruções manualmente quando o Python não está disponível.
@@ -65,13 +104,11 @@ Então peça ao agente, por exemplo:
 
 > Gere o relatório dos chamados deste CSV e uma versão resumida para o WhatsApp.
 
-## Em breve (Lote 2)
+> Resuma as entradas e saídas deste extrato do MEI.
 
-Em planejamento, ainda sem data de lançamento:
+> Confira os recebimentos deste mês e quais recibos do Receita Saúde faltam.
 
-- **pix-mei-financas**: organização de entradas e saídas via Pix e resumo financeiro para MEIs.
-- **receita-saude-carne-leao**: organização de pagamentos de pacientes, recibos do Receita Saúde e preparação de dados para o Carnê-Leão.
-- **seo-geo-br**: revisão de páginas em português do Brasil para buscadores e respostas geradas por IA (GEO).
+> Audite o HTML desta página para SEO e GEO.
 
 ## Direitos
 
