@@ -2,22 +2,22 @@
 
 Catálogo de skills para agentes de IA, criadas por Junior Oliveira para tarefas do dia a dia no Brasil: revisar textos, montar anúncios de marketplace, documentar atendimentos de suporte Windows, organizar finanças de MEI e recebimentos de profissionais de saúde, e revisar páginas para busca e IA.
 
-Este repositório é só uma vitrine. Cada skill é paga e vendida separadamente na SkillHQ. O download do pacote é feito pela página da SkillHQ depois da compra.
+Este repositório é só uma vitrine. Cada skill é paga e vendida separadamente na SkillHQ e na [Agensi](https://www.agensi.io/creators/junior-oliveira). O download do pacote é feito pela plataforma onde a compra foi realizada.
 
-| Skill | Para que serve | Preço |
-| --- | --- | --- |
-| [humanizador-ptbr](https://skillhq.dev/skills/junior-oliveira/humanizador-ptbr) | Tirar vícios de IA de textos em português | $7 |
-| [anuncios-ml-shopee](https://skillhq.dev/skills/junior-oliveira/anuncios-ml-shopee) | Criar e revisar anúncios para Mercado Livre, Shopee e TikTok Shop | $9 |
-| [suporte-windows-chamados](https://skillhq.dev/skills/junior-oliveira/suporte-windows-chamados) | Orientar diagnósticos no Windows 10/11 e gerar relatórios de chamados | $7 |
-| [pix-mei-financas](https://skillhq.dev/skills/junior-oliveira/pix-mei-financas) | Organizar entradas e saídas de MEI, inclusive Pix, e resumir o mês e o ano | $7 |
-| [receita-saude-carne-leao](https://skillhq.dev/skills/junior-oliveira/receita-saude-carne-leao) | Organizar pagamentos de pacientes, recibos do Receita Saúde e o resumo do Carnê-Leão | $9 |
-| [seo-geo-br](https://skillhq.dev/skills/junior-oliveira/seo-geo-br) | Revisar páginas de negócios brasileiros para busca (SEO) e respostas de IA (GEO) | $8 |
+| Skill | Para que serve | Preço | Onde comprar |
+| --- | --- | --- | --- |
+| [humanizador-ptbr](https://skillhq.dev/skills/junior-oliveira/humanizador-ptbr) | Tirar vícios de IA de textos em português | $7 | [SkillHQ](https://skillhq.dev/skills/junior-oliveira/humanizador-ptbr) · [Agensi](https://www.agensi.io/skills/humanizador-de-textos-em-portugu-s-pt-br) |
+| [anuncios-ml-shopee](https://skillhq.dev/skills/junior-oliveira/anuncios-ml-shopee) | Criar e revisar anúncios para Mercado Livre, Shopee e TikTok Shop | $9 | [SkillHQ](https://skillhq.dev/skills/junior-oliveira/anuncios-ml-shopee) · [Agensi](https://www.agensi.io/skills/gerador-de-an-ncios-mercado-livre-shopee-e-tiktok) |
+| [suporte-windows-chamados](https://skillhq.dev/skills/junior-oliveira/suporte-windows-chamados) | Orientar diagnósticos no Windows 10/11 e gerar relatórios de chamados | $7 | [SkillHQ](https://skillhq.dev/skills/junior-oliveira/suporte-windows-chamados) · [Agensi](https://www.agensi.io/skills/suporte-windows-10-11-e-relat-rios-de-chamados) |
+| [pix-mei-financas](https://skillhq.dev/skills/junior-oliveira/pix-mei-financas) | Organizar entradas e saídas de MEI, inclusive Pix, e resumir o mês e o ano | $7 | [SkillHQ](https://skillhq.dev/skills/junior-oliveira/pix-mei-financas) · [Agensi](https://www.agensi.io/skills/organizador-financeiro-mei-e-pix) |
+| [receita-saude-carne-leao](https://skillhq.dev/skills/junior-oliveira/receita-saude-carne-leao) | Organizar pagamentos de pacientes, recibos do Receita Saúde e o resumo do Carnê-Leão | $9 | [SkillHQ](https://skillhq.dev/skills/junior-oliveira/receita-saude-carne-leao) · [Agensi](https://www.agensi.io/skills/receita-sa-de-e-carn-le-o-para-aut-nomos) |
+| [seo-geo-br](https://skillhq.dev/skills/junior-oliveira/seo-geo-br) | Revisar páginas de negócios brasileiros para busca (SEO) e respostas de IA (GEO) | $8 | [SkillHQ](https://skillhq.dev/skills/junior-oliveira/seo-geo-br) · [Agensi](https://www.agensi.io/skills/auditoria-de-seo-e-geo-para-neg-cios-no-brasil) |
 
-Preços em dólares americanos. A compra é feita na SkillHQ; confira o valor atual na página de cada skill.
+Preços em dólares americanos. A compra pode ser feita na SkillHQ ou na Agensi; confira o valor atual na página de cada skill.
 
 ## humanizador-ptbr — $7
 
-[Ver no SkillHQ →](https://skillhq.dev/skills/junior-oliveira/humanizador-ptbr)
+[Ver no SkillHQ →](https://skillhq.dev/skills/junior-oliveira/humanizador-ptbr) · [Ver na Agensi →](https://www.agensi.io/skills/humanizador-de-textos-em-portugu-s-pt-br)
 
 Reescreve textos para soar como uma pessoa escrevendo em português do Brasil. Remove expressões repetitivas como "vale ressaltar", "no cenário atual" e "é fundamental destacar", além de excesso de travessões, traduções literais do inglês e listas engessadas. Preserva os fatos e a opinião de quem escreveu.
 
@@ -29,7 +29,7 @@ Reescreve textos para soar como uma pessoa escrevendo em português do Brasil. R
 
 ## anuncios-ml-shopee — $9
 
-[Ver no SkillHQ →](https://skillhq.dev/skills/junior-oliveira/anuncios-ml-shopee)
+[Ver no SkillHQ →](https://skillhq.dev/skills/junior-oliveira/anuncios-ml-shopee) · [Ver na Agensi →](https://www.agensi.io/skills/gerador-de-an-ncios-mercado-livre-shopee-e-tiktok)
 
 Monta anúncios a partir da ficha do produto, de anotações e de avaliações reais de clientes. Dados que não foram informados ficam marcados como tal, sem inventar medidas, compatibilidade ou depoimentos.
 
@@ -41,7 +41,7 @@ Monta anúncios a partir da ficha do produto, de anotações e de avaliações r
 
 ## suporte-windows-chamados — $7
 
-[Ver no SkillHQ →](https://skillhq.dev/skills/junior-oliveira/suporte-windows-chamados)
+[Ver no SkillHQ →](https://skillhq.dev/skills/junior-oliveira/suporte-windows-chamados) · [Ver na Agensi →](https://www.agensi.io/skills/suporte-windows-10-11-e-relat-rios-de-chamados)
 
 Orienta o diagnóstico de problemas no Windows 10 e 11 e transforma listas de chamados em relatórios.
 
@@ -53,7 +53,7 @@ Orienta o diagnóstico de problemas no Windows 10 e 11 e transforma listas de ch
 
 ## pix-mei-financas — $7
 
-[Ver no SkillHQ →](https://skillhq.dev/skills/junior-oliveira/pix-mei-financas)
+[Ver no SkillHQ →](https://skillhq.dev/skills/junior-oliveira/pix-mei-financas) · [Ver na Agensi →](https://www.agensi.io/skills/organizador-financeiro-mei-e-pix)
 
 Organiza entradas e saídas de MEI, inclusive Pix, a partir de planilha ou extrato transcrito. Separa venda de serviço, venda de comércio, devolução, transferência entre contas próprias, retirada pessoal, despesa e lançamento não identificado. Não conecta banco, não paga e não gera Pix real.
 
@@ -65,7 +65,7 @@ Organiza entradas e saídas de MEI, inclusive Pix, a partir de planilha ou extra
 
 ## receita-saude-carne-leao — $9
 
-[Ver no SkillHQ →](https://skillhq.dev/skills/junior-oliveira/receita-saude-carne-leao)
+[Ver no SkillHQ →](https://skillhq.dev/skills/junior-oliveira/receita-saude-carne-leao) · [Ver na Agensi →](https://www.agensi.io/skills/receita-sa-de-e-carn-le-o-para-aut-nomos)
 
 Organiza pagamentos recebidos de pacientes por profissional de saúde pessoa física, aponta recibo do Receita Saúde ainda não emitido e prepara um resumo mensal para o Carnê-Leão. Não emite recibo, não acessa gov.br, não envia declaração e não calcula imposto.
 
@@ -77,7 +77,7 @@ Organiza pagamentos recebidos de pacientes por profissional de saúde pessoa fí
 
 ## seo-geo-br — $8
 
-[Ver no SkillHQ →](https://skillhq.dev/skills/junior-oliveira/seo-geo-br)
+[Ver no SkillHQ →](https://skillhq.dev/skills/junior-oliveira/seo-geo-br) · [Ver na Agensi →](https://www.agensi.io/skills/auditoria-de-seo-e-geo-para-neg-cios-no-brasil)
 
 Revisa página de clínica, loja ou serviço brasileiro para busca (SEO) e para resposta de assistente de IA (GEO), a partir do HTML ou de uma descrição da página. Não publica o site, não promete primeira posição e não inventa volume de busca, avaliação ou preço.
 
@@ -112,6 +112,6 @@ Então peça ao agente, por exemplo:
 
 ## Direitos
 
-As skills vendidas na SkillHQ são de uso proprietário. A compra permite usar a skill nos próprios agentes, sem autorização para redistribuir o pacote. As skills não têm vínculo com Mercado Livre, Shopee, TikTok, Microsoft ou as demais empresas citadas.
+As skills vendidas na SkillHQ e na Agensi são de uso proprietário. A compra permite usar a skill nos próprios agentes, sem autorização para redistribuir o pacote. As skills não têm vínculo com Mercado Livre, Shopee, TikTok, Microsoft ou as demais empresas citadas.
 
 Sugestões de novas skills são bem-vindas na aba [Issues](https://github.com/jun10rdezope/skills-ia-ptbr/issues).
